@@ -1,0 +1,20 @@
+﻿<Window x:Class="PracticalWork2.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:PracticalWork2"
+        mc:Ignorable="d"
+        Title="PracticalWork1" Height="500" Width="400" WindowStartupLocation="CenterScreen" ResizeMode="NoResize">
+    <StackPanel>
+        <Label Content="Размерность матрицы:" HorizontalAlignment="Center" Margin="5"/>
+        <TextBox x:Name="tbRazmerMatr" Width="130" HorizontalAlignment="Center" Margin="5"/>
+        <Button Content="Создать матрицу" Click="btnCreateMatr_Click" HorizontalAlignment="Center" Margin="5"/>
+        <Label Content="Исходная матрица:" HorizontalAlignment="Center" Margin="5"/>
+        <DataGrid x:Name="dataGridIshodnaiMatr" IsReadOnly="True" Height="100" Width="300" HorizontalAlignment="Center"/>
+        <Button Content="Транспонировать матрицу" Click="btnTransporatedMatr_Click" HorizontalAlignment="Center" Margin="5"/>
+        <Label Content="Транспонированная матрица:" HorizontalAlignment="Center" Margin="5"/>
+        <DataGrid x:Name="dataGridTransporateMatr" IsReadOnly="True" Height="100" Width="300" HorizontalAlignment="Center"/>
+        <Button Content="Очистка" Click="btnClear_Click" HorizontalAlignment="Center" Margin="5"/>
+    </StackPanel>
+</Window>
